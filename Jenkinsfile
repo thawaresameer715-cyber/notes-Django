@@ -14,7 +14,7 @@ pipeline {
 stage("Cloning") { 
             steps {        
                  script{      
-                clone('https://github.com/thawaresameer715-cyber/django-notes-app-preTested.git','main') 
+                clone('https://github.com/thawaresameer715-cyber/Deployment-djangoApp-preTested.git','main') 
                    } 
             }
         }
